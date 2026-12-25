@@ -1,4 +1,4 @@
 interface:
   display_name: "品牌策略 · 资料分析与引导式访谈"
-  short_description: "从空白四象限逐个放入品牌，确认两家邻居，提炼品牌概念、主张与故事"
+  short_description: "定位品牌、检索竞品，从五词中自选两个，用一道产品题定概念，再写主张和故事"
   default_prompt: "请用 $brand-concept-coach 开始一次新的品牌概念提炼。有资料时先读资料，从空白四象限逐步定位，每次只问一个问题。"
